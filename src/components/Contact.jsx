@@ -43,7 +43,7 @@ const channels = [
   {
     label: "Resume",
     value: "Download CV",
-    href: "https://drive.google.com/file/d/1KesL5-yoHMXOowz62X7nG4-koVVdleuD/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/1dV-yrIQLiBHYqtmFiZxrpZ45Z_HtegMm/view?usp=sharing",
   },
 ];
 
