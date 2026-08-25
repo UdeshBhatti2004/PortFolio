@@ -85,6 +85,18 @@ const skillGroups = [
       { name: "Recharts", note: "Data visualisation" },
     ],
   },
+  {
+  id: "devops",
+  label: "DevOps & Cloud",
+  code: "05",
+  description: "Build, ship & scale",
+  skills: [
+    { name: "Docker", note: "Containers · Images" },
+    { name: "GitHub Actions", note: "Automation · Workflows" },
+    { name: "CI/CD", note: "Build · Test · Deploy" },
+    { name: "AWS", note: "ECR · ECS/Fargate · IAM · ALB" },
+  ],
+},
 ];
 
 function SkillChip({ skill, delay = 0 }) {
