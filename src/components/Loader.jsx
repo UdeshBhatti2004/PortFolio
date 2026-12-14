@@ -56,7 +56,7 @@ export default function Loader({ onComplete }) {
         
         <div className="relative w-52 h-72 overflow-hidden">
           <Motion.img
-            src="/Udesh.png"
+            src="/Udesh-1536.webp"
             alt="Udesh"
             className="w-full h-full object-cover object-[50%_20%]"
             initial={{ scale: 1.1, opacity: 0 }}

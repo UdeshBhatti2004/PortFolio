@@ -113,7 +113,7 @@
           
           <div className="relative w-full" style={{ height: "44svh" }}>
             <img
-              src="/Udesh.png"
+              src="/Udesh-1536.webp"
               alt="Udesh Bhatti"
               className="w-full h-full object-cover object-[50%_20%] mt-8"
               style={{
@@ -210,7 +210,7 @@
             style={{ x: imgX, y: imgY, scale: 1.06 }}
           >
             <img
-              src="/Udesh.png"
+              src="/Udesh-1536.webp"
               alt="Udesh Bhatti"
               className="w-full h-full object-cover object-top"
               style={{
