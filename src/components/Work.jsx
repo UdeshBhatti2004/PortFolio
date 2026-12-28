@@ -22,7 +22,7 @@ const projects = [
       "Cloudinary",
       "JWT",
     ],
-    link: "https://school-management-frontend-six-kappa.vercel.app/",
+    link: "https://school-management-frontend-six-kappa.vercel.app/login",
     github: "https://github.com/UdeshBhatti2004/school-management",
     year: "2026",
     type: "Full Stack App",
@@ -55,22 +55,22 @@ const projects = [
       "Recharts",
     ],
     link: "https://invoice-pro-delta.vercel.app/",
-    github: "https://github.com/UdeshBhatti2004/Invoice-Pro",
+    github: "https://invoice-pro-delta.vercel.app/login",
     year: "2026",
     type: "SaaS Platform",
   },
-  {
-    index: "04",
-    title: "React UI Kit",
-    subtitle: "Component Web App",
-    description:
-      "Dynamic responsive web app built with reusable React components. Focused on component architecture, Tailwind design systems and scalable UI patterns.",
-    tech: ["React JS", "Tailwind CSS"],
-    link: "#",
-    github: "https://github.com/UdeshBhatti2004",
-    year: "2024",
-    type: "Frontend",
-  },
+{
+  index: "04",
+  title: "Knowvia",
+  subtitle: "AI Document Assistant",
+  description:
+    "Document-grounded AI assistant that uses semantic retrieval with Gemini embeddings and shows source citations.",
+  tech: ["Python", "FastAPI", "Gemini Embeddings", "Semantic Retrieval"],
+  link: "https://knowvia-brown.vercel.app/",
+  github: "https://github.com/UdeshBhatti2004/Knowvia",
+  year: "2026",
+  type: "AI App",
+},
 ];
 
 

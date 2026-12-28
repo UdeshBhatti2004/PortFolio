@@ -59,6 +59,8 @@ const skillGroups = [
       { name: "JWT", note: "Auth flows" },
       { name: "Redis", note: "Cache · Queue" },
       { name: "Nodemailer", note: "Email pipelines" },
+      { name: "Python (Basic)", note: "Basic Python programming" },
+      { name: "FastAPI (Basic)", note: "Basic FastAPI development" },
     ],
   },
   {
@@ -83,20 +85,23 @@ const skillGroups = [
       { name: "Google Gemini", note: "AI integration" },
       { name: "Stream SDK", note: "Realtime chat & video" },
       { name: "Recharts", note: "Data visualisation" },
+      { name: "Razorpay", note: "Subscriptions · Webhooks" },
+      { name: "RAG", note: "Embeddings · Semantic search" },
+      { name: "Generative AI", note: "Currently learning" },
     ],
   },
   {
-  id: "devops",
-  label: "DevOps & Cloud",
-  code: "05",
-  description: "Build, ship & scale",
-  skills: [
-    { name: "Docker", note: "Containers · Images" },
-    { name: "GitHub Actions", note: "Automation · Workflows" },
-    { name: "CI/CD", note: "Build · Test · Deploy" },
-    { name: "AWS", note: "ECR · ECS/Fargate · IAM · ALB" },
-  ],
-},
+    id: "devops",
+    label: "DevOps & Cloud",
+    code: "05",
+    description: "Build, ship & scale",
+    skills: [
+      { name: "Docker", note: "Containers · Images" },
+      { name: "GitHub Actions", note: "Automation · Workflows" },
+      { name: "CI/CD", note: "Build · Test · Deploy" },
+      { name: "AWS", note: "ECR · ECS/Fargate · IAM · ALB" },
+    ],
+  },
 ];
 
 function SkillChip({ skill, delay = 0 }) {
@@ -119,7 +124,6 @@ function SkillChip({ skill, delay = 0 }) {
       className="relative cursor-default"
       style={{ display: "inline-flex" }}
     >
-      
       <motion.div
         className="absolute left-0 top-0 bottom-0 w-[2px] bg-white/50"
         animate={{
@@ -130,7 +134,6 @@ function SkillChip({ skill, delay = 0 }) {
         transition={{ duration: 0.2 }}
       />
 
-      
       <motion.div
         className="flex flex-col border px-4 py-1.5 relative overflow-hidden"
         animate={{
@@ -141,7 +144,6 @@ function SkillChip({ skill, delay = 0 }) {
         }}
         transition={{ duration: 0.2 }}
       >
-        
         <div className="flex items-center gap-2.5">
           <motion.div
             className="w-1 h-1 rounded-full"
@@ -168,7 +170,6 @@ function SkillChip({ skill, delay = 0 }) {
           </span>
         </div>
 
-        
         <motion.div
           initial={false}
           animate={
@@ -238,7 +239,6 @@ function SkillGroup({ group, index }) {
               key={skill.name}
               skill={skill}
               delay={index * 0.06 + si * 0.05}
-              
             />
           ))}
         </div>
@@ -259,7 +259,6 @@ export default function Skills() {
       className="relative w-full bg-[#080808] text-white overflow-hidden"
       style={{ fontFamily: "var(--font-outfit)" }}
     >
-      
       <motion.div
         className="absolute top-0 left-0 right-0 z-10 h-[1px]"
         style={{
@@ -273,7 +272,6 @@ export default function Skills() {
 
       <div className="w-full h-px bg-white/[0.06]" />
 
-      
       <motion.div
         className="absolute top-0 left-0 w-full overflow-hidden pointer-events-none select-none"
         initial={{ opacity: 0, y: 40 }}
@@ -303,7 +301,6 @@ export default function Skills() {
         animate={isInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.8, delay: 0.15, ease: [0.76, 0, 0.24, 1] }}
       >
-        
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14 sm:mb-20 mt-6">
           <div>
             <motion.div
@@ -385,9 +382,9 @@ export default function Skills() {
           </motion.div>
         </div>
 
-        <LineReveal delay={0.3}  />
+        <LineReveal delay={0.3} />
 
-        <FadeUp delay={0.4}  >
+        <FadeUp delay={0.4}>
           <p
             className="text-[10px] 2xl:text-[13px] tracking-[0.35em] uppercase text-white/20 mt-5 mb-2"
             style={{ fontFamily: "var(--font-outfit)" }}
@@ -408,7 +405,11 @@ export default function Skills() {
               <motion.span
                 className="h-1.5 w-1.5 rounded-full bg-white/45 flex-shrink-0"
                 animate={{ scale: [1, 1.9, 1], opacity: [0.5, 1, 0.5] }}
-                transition={{ duration: 1.45, repeat: Infinity, ease: "easeInOut" }}
+                transition={{
+                  duration: 1.45,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                }}
               />
               <span className="text-[10px] 2xl:text-[13px] tracking-[0.32em] uppercase text-white/25">
                 Always learning — currently exploring TypeScript & Next JS
