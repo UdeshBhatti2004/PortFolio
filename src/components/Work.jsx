@@ -8,6 +8,27 @@ function SpotlightCard({ children, className = "" }) {
 const projects = [
   {
     index: "01",
+    title: "Scholora",
+    subtitle: "School Management System",
+    description:
+      "Multi-school management platform with Admin, Teacher and Student roles. Covers attendance, assignments, lectures, notes and fees, with real-time updates via Socket.IO and Cloudinary file uploads.",
+    tech: [
+      "React JS",
+      "RTK Query",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Socket.IO",
+      "Cloudinary",
+      "JWT",
+    ],
+    link: "https://school-management-frontend-six-kappa.vercel.app/",
+    github: "https://github.com/UdeshBhatti2004/school-management",
+    year: "2026",
+    type: "Full Stack App",
+  },
+  {
+    index: "02",
     title: "BuddyBell",
     subtitle: "Chat & Video Call App",
     description:
@@ -19,7 +40,7 @@ const projects = [
     type: "Full Stack App",
   },
   {
-    index: "02",
+    index: "03",
     title: "InvoicePro",
     subtitle: "AI Invoicing Platform",
     description:
@@ -39,24 +60,12 @@ const projects = [
     type: "SaaS Platform",
   },
   {
-    index: "03",
+    index: "04",
     title: "React UI Kit",
     subtitle: "Component Web App",
     description:
       "Dynamic responsive web app built with reusable React components. Focused on component architecture, Tailwind design systems and scalable UI patterns.",
     tech: ["React JS", "Tailwind CSS"],
-    link: "#",
-    github: "https://github.com/UdeshBhatti2004",
-    year: "2024",
-    type: "Frontend",
-  },
-  {
-    index: "04",
-    title: "Web Templates",
-    subtitle: "HTML & CSS Collection",
-    description:
-      "Multiple responsive web templates with clean modern UI, cross-browser compatibility and pixel-perfect layouts built to production standards.",
-    tech: ["HTML", "CSS"],
     link: "#",
     github: "https://github.com/UdeshBhatti2004",
     year: "2024",
