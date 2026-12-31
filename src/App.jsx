@@ -10,6 +10,7 @@ import Footer from './components/Footer'
 import Loader from './components/Loader'
 import { AnimatePresence, motion as Motion } from 'framer-motion'
 import LenisProvider from './components/LenisProvider'
+import  DemoNotice from './components/DemoNotice'
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -49,6 +50,7 @@ function App() {
         </Motion.main>
         
       )}
+      {!loading && <DemoNotice />}
       </LenisProvider>
     </>
   );
